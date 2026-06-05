@@ -12,9 +12,7 @@ function generate_fixed_templates_F_B_temporal_adjacencies()
 % damped-rotational progression matrix F, designs a smooth pulse-like forcing
 % B(t,:), recursively generates C, and then constructs temporal adjacencies.
 %
-% Output variables are saved in a solver-friendly .mat file. In particular,
-% W_Cube2 is saved so that the existing primary-school loader can read the
-% generated temporal adjacency tensor directly.
+% Output variables are saved in a solver-friendly .mat file. 
 %
 % Run:
 %   generate_fixed_templates_F_B_temporal_adjacencies
