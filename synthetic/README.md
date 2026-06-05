@@ -124,29 +124,29 @@ generate_fixed_templates_F_B_temporal_adjacencies
 
 % Step 2: Run DyLNC and BTD/BCA comparison
 run_fixed_templates_F_B_proposed_and_BTD_comparison_noisyFit_cleanEval_2level
-using saved dataset 
+%using saved dataset 
 cfg.syntheticRootName = '';
 
-and enter your tensorlab path in
+%and enter your tensorlab path in
 
 cfg.tensorlabPath = '';
 
 % Step 3: Run rollout-horizon ablation
 run_fixed_templates_F_B_rollout_consistency_K_sweep
-using saved dataset 
+%using saved dataset 
 cfg.syntheticRootName = '';
 
 
 
 % Step 4: Compute energy-rank diagnostics
 compute_mean_true_template_energy90_99_stable_rank_current_datasets
-using the datasets
+%enter the generated datasets
 
 cfg.datasetRoots = {''};
 
 % Step 5: Rebuild final table
 build_fixed_F_B_LNC_table_L16_L29_from_saved_results
-using saved DyLNC and BTD baselines with the following 
+%enter saved DyLNC and BTD baselines with the following 
 
 cfg.resultRootName ='';
 ```
